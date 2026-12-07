@@ -10,7 +10,7 @@ from __future__ import annotations
 
 from typing import Any, Dict, List, Mapping
 
-from ai_marketplace_monitor.ai import ai_section
+from aimm_core.ai import ai_section
 
 from .ai import (
     BILLING_ENV,

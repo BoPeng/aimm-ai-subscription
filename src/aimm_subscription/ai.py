@@ -42,9 +42,9 @@ import tempfile
 from dataclasses import dataclass, field
 from typing import Any, Dict, List, Mapping, Tuple, Type
 
-from ai_marketplace_monitor.ai import AIBackend, AIConfig, ListingImage
-from ai_marketplace_monitor.listing import Listing
-from ai_marketplace_monitor.utils import hilight
+from aimm_core.ai import AIBackend, AIConfig, ListingImage
+from aimm_core.listing import Listing
+from aimm_core.utils import hilight
 
 # the command of the starter config
 EXAMPLE_COMMAND = "claude -p --model sonnet"
