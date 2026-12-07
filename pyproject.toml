@@ -6,19 +6,19 @@ readme = "README.md"
 authors = [{ name = "Bo Peng", email = "ben.bob@gmail.com" }]
 requires-python = ">=3.10"
 license = { text = "AGPL-3.0-or-later" }
-keywords = ["ai-marketplace-monitor", "aimm", "claude", "claude-code", "subscription", "cli"]
+keywords = ["aimm-core", "aimm", "claude", "claude-code", "subscription", "cli"]
 classifiers = [
   "Development Status :: 3 - Alpha",
   "License :: OSI Approved :: GNU Affero General Public License v3 or later (AGPLv3+)",
   "Programming Language :: Python :: 3",
 ]
 # no SDK: the AI is a command-line tool the user installs and signs in to
-dependencies = ["ai-marketplace-monitor>=1.0.0.dev0,<2"]
+dependencies = ["aimm-core>=0.1.0,<1"]
 
 [project.urls]
 Homepage = "https://github.com/BoPeng/aimm-subscription"
 
-[project.entry-points."ai_marketplace_monitor.ai"]
+[project.entry-points."aimm_core.ai"]
 subscription = "aimm_subscription:SubscriptionBackend"
 
 [build-system]
@@ -31,7 +31,7 @@ dev = ["pytest>=8", "pytest-asyncio>=1.1.0", "mypy>=1.10", "aimm-configure>=0.1.
 
 [tool.uv.sources]
 # develop against the core in the sibling checkout
-ai-marketplace-monitor = { path = "../aimm", editable = true }
+aimm-core = { path = "../aimm-core", editable = true }
 aimm-configure = { path = "../aimm-configure", editable = true }
 
 [tool.pytest.ini_options]
@@ -100,7 +100,7 @@ unfixable = [
 
 [tool.ruff.lint.isort]
 known-first-party = ["aimm_subscription"]
-known-third-party = ["ai_marketplace_monitor"]
+known-third-party = ["aimm_core"]
 
 [tool.ruff.lint.pydocstyle]
 convention = "google"

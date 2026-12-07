@@ -6,9 +6,9 @@ from types import SimpleNamespace
 from typing import Any, Dict
 
 import pytest
-from ai_marketplace_monitor.engine import Engine, EngineOptions, MemorySource
-from ai_marketplace_monitor.evaluations import NOTIFIED, REJECTED, iter_evaluations
-from ai_marketplace_monitor.testing import (
+from aimm_core.engine import Engine, EngineOptions, MemorySource
+from aimm_core.evaluations import NOTIFIED, REJECTED, iter_evaluations
+from aimm_core.testing import (
     DemoChannel,
     DemoMarketplace,
     MemoryStore,

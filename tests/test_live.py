@@ -11,9 +11,9 @@ import os
 import shutil
 
 import pytest
-from ai_marketplace_monitor.ai import ai_backend_class, ai_section
-from ai_marketplace_monitor.marketplaces.base import ItemConfig, MarketplaceConfig
-from ai_marketplace_monitor.testing import demo_listing
+from aimm_core.ai import ai_backend_class, ai_section
+from aimm_core.marketplaces.base import ItemConfig, MarketplaceConfig
+from aimm_core.testing import demo_listing
 
 from tests.conftest import REAL_HOME
 

@@ -11,8 +11,8 @@ from pathlib import Path
 from typing import Any, Dict, List
 
 import pytest
-from ai_marketplace_monitor import ai as core_ai
-from ai_marketplace_monitor.ai import (
+from aimm_core import ai as core_ai
+from aimm_core.ai import (
     EVALUATE_SYSTEM,
     IMAGE_NOTE,
     SUMMARY_SYSTEM,
@@ -23,8 +23,8 @@ from ai_marketplace_monitor.ai import (
     retry_after,
     supported_ai_backends,
 )
-from ai_marketplace_monitor.marketplaces.base import ItemConfig, MarketplaceConfig
-from ai_marketplace_monitor.testing import demo_listing
+from aimm_core.marketplaces.base import ItemConfig, MarketplaceConfig
+from aimm_core.testing import demo_listing
 from PIL import Image
 
 from aimm_subscription import SubscriptionBackend, SubscriptionConfig, SubscriptionError
@@ -165,7 +165,7 @@ def test_a_missing_command_is_reported(monkeypatch: pytest.MonkeyPatch) -> None:
 def test_importing_the_plugin_runs_nothing() -> None:
     code = (
         "import sys, subprocess, aimm_subscription\n"
-        "from ai_marketplace_monitor.ai import supported_ai_backends\n"
+        "from aimm_core.ai import supported_ai_backends\n"
         "assert 'subscription' in supported_ai_backends\n"
         "print('aimm_subscription.configure' in sys.modules)"
     )
