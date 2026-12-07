@@ -88,7 +88,7 @@ commands with `{image}`.
 
 ## With `aimm configure`
 
-With [aimm-configure](https://github.com/unitysvc-labs/aimm-configure) installed, the configure
+With [aimm-configure](https://github.com/BoPeng/aimm-configure) installed, the configure
 chat knows how to set up a subscription section, and can check it with
 `subscription.check_command`: a one-word request through the section's command, which tells
 whether the tool is installed and signed in. It uses a little of the subscription, so the chat
