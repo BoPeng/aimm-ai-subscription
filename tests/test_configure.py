@@ -9,8 +9,8 @@ from typing import Any, List, Tuple
 
 import pytest
 
-from aimm_subscription import SubscriptionBackend
-from aimm_subscription.configure import CHECK_TIMEOUT, CONFIRM, check_command
+from aimm_ai_subscription import SubscriptionBackend
+from aimm_ai_subscription.configure import CHECK_TIMEOUT, CONFIRM, check_command
 from tests.conftest import CLAUDE, TOKEN, FakeCLI, answer, failure
 
 

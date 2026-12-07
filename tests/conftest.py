@@ -16,13 +16,13 @@ from typing import Any, Callable, Dict, List
 
 import pytest
 
-from aimm_subscription import ai as plugin_ai
-from aimm_subscription.ai import BILLING_ENV
+from aimm_ai_subscription import ai as plugin_ai
+from aimm_ai_subscription.ai import BILLING_ENV
 
 # the user's home, for the live test's claude login; read before the fixtures replace it
 REAL_HOME = os.environ.get("HOME", "")
 # aimm reads where it keeps its files when it is imported: never the user's
-os.environ["AIMM_HOME"] = tempfile.mkdtemp(prefix="aimm-subscription-tests-")
+os.environ["AIMM_HOME"] = tempfile.mkdtemp(prefix="aimm-ai-subscription-tests-")
 
 CLAUDE = "claude -p --model sonnet"
 TOKEN = "sk-ant-oat01-" + "a1" * 24

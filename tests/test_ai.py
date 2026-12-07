@@ -27,9 +27,9 @@ from aimm_core.marketplaces.base import ItemConfig, MarketplaceConfig
 from aimm_core.testing import demo_listing
 from PIL import Image
 
-from aimm_subscription import SubscriptionBackend, SubscriptionConfig, SubscriptionError
-from aimm_subscription import ai as plugin_ai
-from aimm_subscription.ai import BILLING_ENV, DEFAULT_TIMEOUT, scrub
+from aimm_ai_subscription import SubscriptionBackend, SubscriptionConfig, SubscriptionError
+from aimm_ai_subscription import ai as plugin_ai
+from aimm_ai_subscription.ai import BILLING_ENV, DEFAULT_TIMEOUT, scrub
 from tests.conftest import CLAUDE, TOKEN, FakeCLI, answer, failure
 
 
@@ -164,10 +164,10 @@ def test_a_missing_command_is_reported(monkeypatch: pytest.MonkeyPatch) -> None:
 
 def test_importing_the_plugin_runs_nothing() -> None:
     code = (
-        "import sys, subprocess, aimm_subscription\n"
+        "import sys, subprocess, aimm_ai_subscription\n"
         "from aimm_core.ai import supported_ai_backends\n"
         "assert 'subscription' in supported_ai_backends\n"
-        "print('aimm_subscription.configure' in sys.modules)"
+        "print('aimm_ai_subscription.configure' in sys.modules)"
     )
     out = subprocess.run([sys.executable, "-c", code], capture_output=True, text=True, check=True)
     assert out.stdout.strip() == "False"
