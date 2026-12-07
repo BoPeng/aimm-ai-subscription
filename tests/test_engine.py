@@ -16,7 +16,7 @@ from aimm_core.testing import (
     install_demo_providers,
 )
 
-from aimm_subscription import SubscriptionBackend
+from aimm_ai_subscription import SubscriptionBackend
 from tests.conftest import CLAUDE, FakeCLI, answer
 
 FAST: Dict[str, Any] = {

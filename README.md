@@ -1,4 +1,4 @@
-# aimm-subscription
+# aimm-ai-subscription
 
 AI command-line tools signed in with a subscription, such as
 [Claude Code](https://claude.com/claude-code), for
@@ -12,7 +12,7 @@ subscription's usage limits instead of being billed per token.
 ## Install
 
 ```bash
-pip install aimm-subscription
+pip install aimm-ai-subscription
 ```
 
 Install the AI tool and sign in, as the user that runs aimm, on the machine aimm runs on. For

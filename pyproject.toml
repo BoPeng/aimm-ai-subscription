@@ -1,5 +1,5 @@
 [project]
-name = "aimm-subscription"
+name = "aimm-ai-subscription"
 version = "0.1.0"
 description = "AI command-line tools signed in with a subscription, such as Claude Code, for AI Marketplace Monitor"
 readme = "README.md"
@@ -16,10 +16,10 @@ classifiers = [
 dependencies = ["aimm-core>=0.1.0,<1"]
 
 [project.urls]
-Homepage = "https://github.com/BoPeng/aimm-subscription"
+Homepage = "https://github.com/BoPeng/aimm-ai-subscription"
 
 [project.entry-points."aimm_core.ai"]
-subscription = "aimm_subscription:SubscriptionBackend"
+subscription = "aimm_ai_subscription:SubscriptionBackend"
 
 [build-system]
 requires = ["hatchling"]
@@ -99,7 +99,7 @@ unfixable = [
 ]
 
 [tool.ruff.lint.isort]
-known-first-party = ["aimm_subscription"]
+known-first-party = ["aimm_ai_subscription"]
 known-third-party = ["aimm_core"]
 
 [tool.ruff.lint.pydocstyle]
