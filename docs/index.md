@@ -22,4 +22,4 @@ container: the aimm image has none.
 
 ## What it provides
 
-- [AI service](ai.md): how to set it up and its options
+- [AI service](ai.md): rate listings with an AI command-line tool signed in with your subscription: setup, what the tool is and is not allowed to do, and its options
