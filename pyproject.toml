@@ -1,6 +1,6 @@
 [project]
 name = "aimm-ai-subscription"
-version = "0.1.0"
+version = "0.1.1"
 description = "AI command-line tools signed in with a subscription, such as Claude Code, for AI Marketplace Monitor"
 readme = "README.md"
 authors = [{ name = "Bo Peng", email = "ben.bob@gmail.com" }]
@@ -17,6 +17,7 @@ dependencies = ["aimm-core>=0.1.0,<1"]
 
 [project.urls]
 Homepage = "https://github.com/BoPeng/aimm-ai-subscription"
+Documentation = "https://ai-marketplace-monitor.readthedocs.io/en/latest/modular/aimm-ai-subscription/index.html"
 
 [project.entry-points."aimm_core.ai"]
 subscription = "aimm_ai_subscription:SubscriptionBackend"
